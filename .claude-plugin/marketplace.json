@@ -5,14 +5,14 @@
     "email": "chris@caboodle.studio"
   },
   "metadata": {
-    "description": "Cognitive accessibility and cognitive-load auditing for Claude.",
+    "description": "UX design skills for Claude, starting with cognitive accessibility and cognitive-load auditing.",
     "version": "2.1.0"
   },
   "plugins": [
     {
-      "name": "cognitive-design-principles",
-      "source": "./plugins/cognitive-design-principles",
-      "description": "Audit any UI for cognitive load and cognitive accessibility (W3C COGA): 48 sourced principles; top 3 findings first."
+      "name": "ux-design-skills",
+      "source": "./plugins/ux-design-skills",
+      "description": "UX design skills for Claude. Includes cognitive-design-principles: audit any UI for cognitive load and cognitive accessibility (W3C COGA), with 48 sourced principles and the top 3 findings first."
     }
   ]
 }

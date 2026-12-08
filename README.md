@@ -1,6 +1,6 @@
-# Caboodle Skills
+# UX Design Skills
 
-A marketplace of [Agent Skills](https://agentskills.io/specification) for Claude — reusable, self-contained capabilities that Claude loads on demand when a task matches. Each skill is packaged as a Claude Code plugin so it can be installed (and updated) with `/plugin`.
+[Agent Skills](https://agentskills.io/specification) for UX design work in Claude — reusable, self-contained capabilities that Claude loads on demand when a task matches. They ship together as one Claude Code plugin, `ux-design-skills`, so you can install (and update) them with `/plugin`.
 
 ## Skills
 
@@ -14,15 +14,15 @@ Audit any UI for cognitive load and cognitive accessibility (W3C COGA): 48 sourc
 - Covers cognitive load and cognitive accessibility only; sensory and motor checks (contrast, keyboard, captions, flashing) are left to WCAG checkers
 - Includes a code-pattern → principle lookup table (e.g. `onPaste` preventDefault → `M3`)
 
-📄 [`SKILL.md`](./plugins/cognitive-design-principles/skills/cognitive-design-principles/SKILL.md) · [the 48 principles](./plugins/cognitive-design-principles/skills/cognitive-design-principles/references/principles.md)
+📄 [`SKILL.md`](./plugins/ux-design-skills/skills/cognitive-design-principles/SKILL.md) · [the 48 principles](./plugins/ux-design-skills/skills/cognitive-design-principles/references/principles.md)
 
 ## Install (recommended: plugin marketplace)
 
-In Claude Code, add this repo as a marketplace once, then install the skills you want:
+In Claude Code, add this repo as a marketplace once, then install the plugin:
 
 ```
-/plugin marketplace add teamcaboodle/claud-ai-skills
-/plugin install cognitive-design-principles@caboodle-skills
+/plugin marketplace add teamcaboodle/ux-design-skills
+/plugin install ux-design-skills@caboodle-skills
 ```
 
 To pull later improvements:
@@ -38,7 +38,7 @@ Skills load automatically when a task matches their description — no restart n
 Each skill also works as a plain folder. Copy just the inner skill directory into your skills path:
 
 ```bash
-cp -r plugins/cognitive-design-principles/skills/cognitive-design-principles \
+cp -r plugins/ux-design-skills/skills/cognitive-design-principles \
       /path/to/your-project/.claude/skills/
 ```
 
@@ -50,7 +50,7 @@ Claude discovers the skill from its `SKILL.md` frontmatter on the next session (
 .claude-plugin/
   marketplace.json                     # marketplace catalog: "caboodle-skills"
 plugins/
-  cognitive-design-principles/
+  ux-design-skills/
     .claude-plugin/plugin.json
     skills/cognitive-design-principles/
       SKILL.md
@@ -73,7 +73,7 @@ The `cognitive-design-principles` skill adapts and synthesises publicly availabl
 - CPACC Body of Knowledge and the 7 Principles of Universal Design
 - Published research, cited per principle
 
-Every principle cites its sources; see the [Source key](./plugins/cognitive-design-principles/skills/cognitive-design-principles/references/principles.md#source-key) for versions and links.
+Every principle cites its sources; see the [Source key](./plugins/ux-design-skills/skills/cognitive-design-principles/references/principles.md#source-key) for versions and links.
 
 These sources remain the property of their respective owners. The MIT license below covers this repository's original structuring, wording, and tooling.
 
