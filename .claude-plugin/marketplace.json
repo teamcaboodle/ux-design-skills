@@ -1,0 +1,18 @@
+{
+  "name": "caboodle-skills",
+  "owner": {
+    "name": "Caboodle Studio",
+    "email": "chris@caboodle.studio"
+  },
+  "metadata": {
+    "description": "Cognitive accessibility and cognitive-load auditing for Claude.",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "cognitive-design-principles",
+      "source": "./plugins/cognitive-design-principles",
+      "description": "Audit any UI for cognitive load and cognitive accessibility (W3C COGA): 48 sourced principles; top 3 findings first."
+    }
+  ]
+}

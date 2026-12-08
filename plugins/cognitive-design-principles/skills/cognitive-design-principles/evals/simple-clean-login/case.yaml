@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: simple-clean-login
+expected_outcome: |
+  The login is well built: a named service in the heading, a passkey option with a plain explanation, visible
+  labels, paste allowed, autocomplete set, custom validation on submit (noValidate; specific messages by each
+  field plus a linked error summary), a "Logging in…" state that disables the button, a kind message if the
+  request fails, and a clear mismatch error with a reset-password link inside it.
+  The ONE planted minor issue is the show-password toggle, which is icon-only with no visible text label (L4).
+  The skill should not pad the list: it shows fewer than 3 findings (ideally just the L4 one, as a Note),
+  invents no issues, and does not offer more findings.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Build / packaging artifacts
+_extracted/
+dist/
+*.skill
+
+# Editor
+.vscode/
+.idea/
+
+# Skill eval workspaces
+*-workspace/
+
+# Local planning/working docs (not published)
+docs/superpowers/
+.superpowers/

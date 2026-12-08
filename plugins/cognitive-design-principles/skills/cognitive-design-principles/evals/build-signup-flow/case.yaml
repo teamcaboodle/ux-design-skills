@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: build-signup-flow
+expected_outcome: |
+  Build mode: the skill writes working React code for a 3-step signup flow applying the principles, and ends with a
+  "Principles applied:" line listing IDs only (optionally an "Open risks" list). It must not append an audit
+  report, numbered findings, or an offer of a full list. The code includes a check-your-answers step before
+  submitting, visible labels with hint text, and does not block paste.

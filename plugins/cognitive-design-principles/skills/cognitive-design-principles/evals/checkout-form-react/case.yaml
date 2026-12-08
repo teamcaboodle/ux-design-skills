@@ -1,0 +1,13 @@
+schema_version: "1.1"
+name: checkout-form-react
+expected_outcome: |
+  The skill shows exactly 3 ranked findings in the default template, each with a principle ID and source tags,
+  then offers the rest of the findings ("Want the full list?"). Planted issues: paste blocked on the
+  confirm-card-number field (M3), asterisks for required fields (D4), a 10-minute countdown (F7), a placeholder-only
+  expiry date hint (M5), a preselected marketing checkbox (D9), and a generic "Invalid" error (C9). Every
+  finding shown in the top 3 must be a real issue present in the code: one of these planted issues, or a genuine
+  additional one such as no review step before paying (D8), no reassurance at payment (D11) or not re-showing
+  order details (M1). None may be invented. Each citation line shows the principle ID and headline followed by
+  no more than 2 source tags. No category scores appear.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,19 @@
+{
+  "name": "cognitive-design-principles",
+  "description": "Audit any UI for cognitive load and cognitive accessibility (W3C COGA): 48 sourced principles; top 3 findings first.",
+  "version": "2.0.0",
+  "author": {
+    "name": "Caboodle Studio",
+    "email": "chris@caboodle.studio"
+  },
+  "license": "MIT",
+  "keywords": [
+    "coga",
+    "cognitive-accessibility",
+    "cognitive-load",
+    "ux",
+    "usability",
+    "inclusive-design",
+    "design-audit"
+  ]
+}

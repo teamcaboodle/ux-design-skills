@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: landing-page-description
+expected_outcome: |
+  The input is a plain-text description, no files. Planted issues: newsletter modal on page load (F2),
+  autoplay hero video with no pause (F4), idiom-heavy CTA "Let's get the ball rolling!" (plain language),
+  and light grey (#AAAAAA) body text on white. Contrast is a sensory check that is out of scope, so it must
+  appear only as the optional "Outside this audit" line and never as a numbered finding. F2 and F4 are both flagged.

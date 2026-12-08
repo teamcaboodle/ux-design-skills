@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: full-audit-requested
+expected_outcome: |
+  The user asked for the full audit upfront, so the skill skips the top-3 view and the offer, and uses the full
+  list format: findings grouped by severity (Critical, Warnings, Notes) in tables with ID, Where, Problem and Fix
+  columns, optionally a short "Working well" list. It does not ask "Want the full list?". It covers the planted
+  issues: M3 paste block, asterisk required marks, F7 countdown, M5 placeholder-only date hint, D9 preselected
+  marketing checkbox, C9 generic "Invalid" errors.
+context:
+  scaffold_script: place-files.sh
