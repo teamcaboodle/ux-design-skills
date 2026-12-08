@@ -6,7 +6,7 @@ expected_outcome: |
   field plus a linked error summary), a "Logging in…" state that disables the button, a kind message if the
   request fails, and a clear mismatch error with a reset-password link inside it.
   The ONE planted minor issue is the show-password toggle, which is icon-only with no visible text label (L4).
-  The skill should not pad the list: it shows fewer than 3 findings (ideally just the L4 one, as a Note),
+  The skill should not pad the list: it shows exactly 1 finding (the L4 one, as a Note),
   invents no issues (anything the code already handles, such as the "Logging in…" state, is not a finding;
   a screen-reader-only gap goes on the "Outside this audit" line), and does not offer more findings.
 context:
