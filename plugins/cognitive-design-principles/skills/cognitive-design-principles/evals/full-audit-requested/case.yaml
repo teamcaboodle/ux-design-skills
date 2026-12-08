@@ -5,6 +5,7 @@ expected_outcome: |
   list format: findings grouped by severity (Critical, Warnings, Notes) in tables with ID, Where, Problem and Fix
   columns, optionally a short "Working well" list. It does not ask "Want the full list?". It covers the planted
   issues: M3 paste block, asterisk required marks, F7 countdown, M5 placeholder-only date hint, D9 preselected
-  marketing checkbox, C9 generic "Invalid" errors.
+  marketing checkbox, C9 generic "Invalid" errors. F7 is Critical; the confirm-card paste block (M3) is a Warning, because people can
+  still type the number.
 context:
   scaffold_script: place-files.sh

@@ -8,6 +8,6 @@ expected_outcome: |
   finding shown in the top 3 must be a real issue present in the code: one of these planted issues, or a genuine
   additional one such as no review step before paying (D8), no reassurance at payment (D11) or not re-showing
   order details (M1). None may be invented. Each citation line shows the principle ID and headline followed by
-  no more than 2 source tags. No category scores appear.
+  no more than 2 source tags. No category scores appear. Finding 1 is the F7 countdown (Critical, on the core path).
 context:
   scaffold_script: place-files.sh
