@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Cognitive accessibility and cognitive-load auditing for Claude.",
-    "version": "2.0.0"
+    "version": "2.1.0"
   },
   "plugins": [
     {

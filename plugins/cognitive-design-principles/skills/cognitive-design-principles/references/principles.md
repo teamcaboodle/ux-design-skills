@@ -681,6 +681,7 @@ These are sensory or motor checks. A WCAG checker covers them better.
 
 - Handedness: UD 2b
 - Keyboard access and visible focus: WCAG 2.1.1, 2.4.7
+- Screen-reader announcements and accessible names: WCAG 4.1.2, 4.1.3
 - Flashing: WCAG 2.3.1
 - Captions for deaf users: WCAG 1.2.2 (the processing side of video is in C6)
 - Colour vision: WCAG 1.4.1 (consistent colour meaning and colour keys people must memorise are in C8)
