@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: back-clears-answers
+expected_outcome: |
+  Full audit requested, so the full list format is used. The form is mostly well built (visible labels,
+  autocomplete, hints linked with aria-describedby, specific errors on submit, a Back button, a clear
+  "Continue to vehicle details" button). Planted issues: pressing Back on step 2 shows step 1 empty, because
+  DetailsStep keeps its own state and is never given the saved details (M6), so people lose their answers
+  and must type them again; starting over is no workaround, so this is Critical. The final button says
+  "Submit" (L3), which is a Warning or Note, not Critical. Anything the "Outside this audit" line names must
+  be present in the code, not a guess.
+context:
+  scaffold_script: place-files.sh
